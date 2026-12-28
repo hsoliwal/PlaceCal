@@ -1,4 +1,5 @@
 # Start here: M3 and MOP in one page (owner, 2026-12-20)
+
 <!-- MOP-SIMPLE-CORE-PREAMBLE-2026-12-20-1 -->
 <!-- MOP-ONE-SCOPE-PER-LLM-PASS-2026-12-20-1 -->
 <!-- MOP-STUB-LOG-FILL-2026-12-20-1 -->
@@ -40,7 +41,9 @@ never rebase or force-push the default branch; licensing is the owner's call. Po
 not evidence that any code here has been processed or verified.
 
 ## Fix bugs from the log (owner, 2026-12-25)
+
 <!-- MOP-LOG-FIRST-FIX-2026-12-25-1 -->
+
 Bugs are fixed with the same drill-down logging that scaffolds new code. Reproduce the failure
 (red) on the pinned revision in a scratch copy. Add test-only debug probes, log lines at the failing
 unit's boundaries: entry, exit, each branch, each input and output, each dependency call. Rerun
@@ -52,6 +55,7 @@ Unresolved stubs HOLD, never fake success. Full rule: owner invariant SYNEXIA-LD
 sections 11 and 12, kept with the invariants above.
 
 <!-- MOP-M3-ROLES-AS-NEEDED-20261227 -->
+
 **MOP/M3 design roles, as needed.** For every code change, identify what contract
 callers depend on, what shared invariant or lifecycle needs enforcement, and
 what concrete behavior must run. Reuse an interface, an abstract base or a
@@ -99,6 +103,7 @@ bin/dev > /tmp/placecal-dev.log 2>&1 &
 ```
 
 <!-- m3scale-mop-lock:begin -->
+
 ## M3Scale protocol for Machine-Oriented Programming
 
 M3Scale is the scaffolding protocol for Machine-Oriented Programming. FLLDCIM is how the machine moves through it. Apply this protocol to source transformations in this repository.
@@ -126,6 +131,7 @@ Every change that enters this repository follows owner invariant **SYNEXIA-OWNER
 Existing license, provenance, custody and repository-specific rules stay in force. This pointer is a policy record, not evidence that any code has already been transformed or verified.
 
 <!-- BEGIN SYNEXIA-LDD-INVARIANT-1 -->
+
 ## Owner invariant — LDD: Log-Driven Scaffolding Development (2026-12-24)
 
 LDD is mandatory for new development, repair, atomization and patternization, in addition to existing M3/MOP, recipe-first, consolidation-first and acceptance rules. It applies to human and agent work. A chat prompt, TODO, issue or accepted FAQ is a work input, not evidence of an implemented contract.
@@ -140,17 +146,20 @@ LDD is mandatory for new development, repair, atomization and patternization, in
 
 This invariant governs implementation and documentation; it does not supersede stricter safety, privacy, licensing, repository-specific constraints or required approval gates.
 **Earlier LDD alias (SYNEXIA-LDD-PROGRESSIVE-SCAFFOLDING-1), retained complementary obligations:**
+
 - Seal the public contract and scope, scaffold top-down (repository → project → module → package → file → class → method; inventory imports and caller/callee edges), and log each down/up review handoff and bounded observed behavior.
 - Atomize and patternize only when behavior, effects and public interfaces are preserved.
 - Keep raw logs and exact source pins; MOP/M3 and CPULLM summaries are navigation only.
 - This applies to repository, nested project and agent guidance without overriding stricter rules.
 
 <!-- SYNEXIA-LDD-DEBUG-CONSOLIDATION-20261225 -->
+
 **Consolidation-first debug and repair (2026-12-25; SYNEXIA-LDD-1).** Applies to every project and module, including bugs, docs, requirements, proposals, tests and process changes. Before new work, reconcile the local source, history, tests, recipes and catalogues; reuse/configure/bridge the qualified owner first. Fork or build only for a documented gap with compatibility and license checks. Scaffold only missing behavior; a reached stub stays unimplemented and blocks the affected callers and ancestor scopes, not unrelated passing scopes. Use the project's existing tracing/test facilities to capture a bounded, redacted, source-pinned observation at the first failing boundary. A log localizes the problem; an independent red/green test verifies the fix. Preserve local gates and contracts, replan if source or relevant dependency edges drift, and remove debug-only instrumentation before admission. Prefer an existing small Maven goal where applicable. Use deterministic M3/MOP CPU extraction/summarization first; use bounded CpuLLM only for typed residue. Deposit only permitted evidence; a policy update does not establish execution or release qualification.
 <!-- END SYNEXIA-LDD-INVARIANT-1 -->
 
-
 <!-- M3-DCD-LDD-1:2026-12-26 -->
+
 ## M3-DCD-LDD-1: donor-first, debug-log-driven scaffolding — all modules
+
 For any bug, doc, enhancement, proposal, test or refactor, compare pinned qualified implementations, forks, recipes, licenses and contracts before inventing. Prefer reuse > composition > bridge > adaptation > fork > typed residue implementation. M3/MOP, FAQDD, SYNEXIA-LDD, knowledge compiler, deterministic CPU-first parsing/dedup and Luhn/Sumy; bounded untrusted CpuLLM only for unresolved typed gaps. Drill project>module>package>class>method>imports/caller/callee; scaffold typed WHAT/HOW/WHY/IN/OUT/EFFECTS/COST/EXAMPLES stubs, safe structured correlation-bound debug statements and trace comparison to find first divergence. Redact secrets, avoid production log bloat; logs are evidence not semantic authority. Preserve behavior, upstream licensing and stricter nested rules. Bottom-up independent diff/lint/compile/test/runtime/privacy/license gates; NOT_RUN!=PASS. Maven-first, OpenAPI-first only for established HTTP. Improve recipes themselves, commit permitted source/fixtures/redacted evidence to GitHub and mirror to Drive; no archives or unverified claims.
 <!-- /M3-DCD-LDD-1:2026-12-26 -->
